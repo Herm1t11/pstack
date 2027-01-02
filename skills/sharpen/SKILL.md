@@ -1,16 +1,16 @@
 ---
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-disable-model-invocation: true
+description: >-
+  Use when the user asks to sharpen, clarify, or tighten a vague prompt or task
+  before executing it. Makes the ask deeper and verifiable without bloating scope.
 ---
 
-I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:
+# 把需求说扎实（不擅自扩范围）
 
-1. Say what a top professional in this field would do here that I'm not asking for.
-2. Name the rawest material they would start from instead of what has already been digested for me.
-3. Name the specific methods and tools they would use.
-4. Say what, other than you or me, would show the result is right.
+只帮用户把需求理顺、补齐关键验证标准，**不要直接开始执行原任务**（除非用户明确说直接干）。
 
-Then rewrite my prompt to ask for exactly that.
-
-Have the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for me to make.
+1. **区分两种问题**：
+   - 能靠跑一下小实验/看代码定下来的问题，直接建议先查或先做原型。
+   - 真正影响结果的产品取舍或个人偏好，列出来让用户拍板（别问琐碎细节）。
+2. **补上“怎么做才算对”**：帮用户明确原始材料在哪里、要防住什么坑、最后用什么客观标准验收。
+3. **交给用户一段可直接发的短指令**：去掉空话和虚词，让它更准、更容易验证，而不是更长。

@@ -1,21 +1,14 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "pstack",
-  "version": "0.15.51",
-  "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+  "name": "pstack-lite",
+  "displayName": "pstack Lite（精简工程规矩）",
+  "version": "1.0.0",
+  "description": "从 pstack 提炼的实用工程规矩与按需工作流：少写废代码、先复现再修、必须真跑验证、用提交历史说话、直白沟通。",
   "author": {
-    "name": "Lauren Tan"
+    "name": "Herm1t11 (distilled from Lauren Tan's pstack, MIT)"
   },
-  "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
-  "repository": "https://github.com/cursor/plugins",
-  "license": "MIT",
-  "keywords": [
-    "pstack",
-    "poteto-mode",
-    "workflow",
-    "principles",
-    "agent-style",
-    "subagents",
-    "unslop"
+  "suggestedPrompts": [
+    "按 bug-fix 流程先复现这个问题，再定位根因并验证修复",
+    "用 why 查一下这段代码当年为什么要这么写",
+    "用 clean-diff 检查我这次改动，删掉废话注释和多余代码"
   ]
 }
